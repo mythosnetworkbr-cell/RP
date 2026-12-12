@@ -5,9 +5,9 @@ import {LinearGradient} from 'expo-linear-gradient';
 import {installBundledOrRemoteCache} from './cacheService';
 import {prepareClient,launchClient} from './clientService';
 
-const SERVER={name:'MYTHØS ROLEPLAY',host:'51.68.107.75',port:10961,players:0,slots:500,mode:'Android',client:'2.11'};
+const SERVER={name:'MYTHØS ROLEPLAY',host:'ip.oscrias.com.br',port:7777,players:0,slots:500,mode:'Android',client:'2.11'};
 const APP_ICON=require('./assets/app-icon.png');
-const RED='#ff202e',GREEN='#19ff62',WHITE='#fff';
+const RED='#8a2be2',GREEN='#d946ef',WHITE='#fff';
 
 function Background({children}){return <View style={s.bg}><LinearGradient colors={['#050505','#260004','#031407','#050505']} locations={[0,.42,.72,1]} style={StyleSheet.absoluteFill}/><View style={s.redGlow}/><View style={s.greenGlow}/>{children}</View>}
 function BottomNav({setScreen,onPlay}){return <View style={s.bottom}><Pressable onPress={()=>setScreen('home')} style={s.nav}><Text style={s.navIcon}>⌂</Text><Text style={s.navLabel}>INÍCIO</Text></Pressable><Pressable onPress={onPlay} style={s.play}><Text style={s.playText}>▶</Text></Pressable><Pressable onPress={()=>setScreen('settings')} style={s.nav}><Text style={s.navIcon}>⚙</Text><Text style={s.navLabel}>CONFIGURAÇÕES</Text></Pressable></View>}
