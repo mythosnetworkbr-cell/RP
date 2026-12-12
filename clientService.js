@@ -5,7 +5,7 @@ import {Linking} from 'react-native';
 
 export const CLIENT_URL='https://github.com/mythosnetworkbr-cell/RP/releases/download/mythos-client-v2.10.1/mythos-samp-mobile-2.10-v2.10.1.apk';
 export const CLIENT_PACKAGE='br.com.mythos.sampclient';
-export const SERVER_URI='samp://51.68.107.75:10961';
+export const SERVER_URI='samp://ip.oscrias.com.br:7777';
 let selectedServerUri=SERVER_URI;
 
 async function downloadToLocal(onProgress){
